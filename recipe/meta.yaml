@@ -3,7 +3,7 @@
 
 package:
   name: r-forestfloor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
 
 build:
   skip: true  # [osx]
-  number: 7
+  number: 8
   rpaths:
     - lib/R/lib/
     - lib/
